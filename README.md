@@ -21,4 +21,4 @@ npm run build
 Le site est publié avec GitHub Pages à l’adresse :
 https://cherifsow-coder.github.io/05/
 
-Chaque push sur `main` lance automatiquement le workflow GitHub Actions qui construit et publie le site. Le routage utilise des URL avec fragment (`#/...`) pour que les pages fonctionnent aussi après un rechargement sur l’hébergement statique.
+GitHub Pages sert le dossier `docs` de la branche `main`. Pour publier une nouvelle version, lance `npm run build`, puis committe et pousse les changements de `docs`. Le routage utilise des URL avec fragment (`#/...`) pour que les pages fonctionnent aussi après un rechargement sur l’hébergement statique.
